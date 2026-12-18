@@ -5,6 +5,15 @@ import portrait from "@/assets/profile/portrait.png";
 
 // Screenshots. Importing them (rather than linking to public/) gives each a
 // fingerprinted URL that browsers can cache for a year, its size, and a blur preview.
+import mAliGraphics from "@/assets/work/m-ali-portfolio/graphics.png";
+import mAliHome from "@/assets/work/m-ali-portfolio/home.png";
+import mAliInstagram from "@/assets/work/m-ali-portfolio/instagram.png";
+import mAliPhoneGraphics from "@/assets/work/m-ali-portfolio/phone-graphics.png";
+import mAliPhoneHome from "@/assets/work/m-ali-portfolio/phone-home.png";
+import mAliPhoneInstagram from "@/assets/work/m-ali-portfolio/phone-instagram.png";
+import mAliPhoneVideos from "@/assets/work/m-ali-portfolio/phone-videos.png";
+import mAliSpecialties from "@/assets/work/m-ali-portfolio/specialties.png";
+import mAliVideos from "@/assets/work/m-ali-portfolio/videos.png";
 import moneyBreakdown from "@/assets/work/money/breakdown.png";
 import moneyBudgets from "@/assets/work/money/budgets.png";
 import moneyConnector from "@/assets/work/money/connector.png";
@@ -476,6 +485,124 @@ const allProjects: Project[] = [
       "Scroll-driven animations",
       "View Transitions",
       "next/og",
+      "Vercel",
+    ],
+  },
+  {
+    slug: "m-ali-portfolio",
+    name: "M. Ali Portfolio",
+    summary:
+      "A Persian, right-to-left portfolio for a media specialist, where he edits every text, image and video himself in a CMS inside the same app.",
+    tags: ["Next.js", "Payload CMS", "Postgres", "CSS Modules"],
+    screenshot:
+      "The M. Ali portfolio's hero: his name and role, a short introduction and his photo, above a row of partner logos",
+    image: mAliHome,
+    links: [
+      { label: "Live site", href: "https://www.mohammadalighasemi.ir" },
+      { label: "Code", href: "https://github.com/mrghasemi1992/m.ali-portfolio" },
+    ],
+    intro:
+      "A portfolio for Mohammad Ali Ghasemi, a media specialist: Instagram, long and short video, graphics and news photography. The page is in Persian, reads right to left, and every text, image and video on it is edited in a CMS that runs inside the same app, so he can change it without a developer.",
+    facts: [
+      { label: "For", value: "Mohammad Ali Ghasemi, media specialist" },
+      { label: "Role", value: "Design and code" },
+      { label: "Year", value: "2026" },
+      { label: "Platform", value: "Web, desktop and phone, in Persian (RTL)" },
+      { label: "Hosting", value: "Vercel" },
+    ],
+    features: [
+      {
+        title: "The page",
+        items: [
+          "A hero with his name, role and photo, then a marquee of the outlets and brands he has worked with.",
+          "Specialties, work history and a row of Instagram reels, with the profile's numbers next to them.",
+          "Long and short videos, graphic design work and a photojournalism gallery with category filters.",
+          "Each section has its own link in the menu, and a section with nothing in it hides itself.",
+        ],
+      },
+      {
+        title: "Click actions",
+        items: [
+          "Every reel and video either opens a link in a new tab, such as an Instagram post, or plays in a player on the site.",
+          "The in-site player handles video files and YouTube links, with a tall frame for reels and a wide one for videos.",
+          "Graphic work opens in a lightbox, and the photo gallery filters by topic.",
+        ],
+      },
+      {
+        title: "Editing",
+        items: [
+          "An admin panel in Persian, so every label, field and option is in the editor's own language.",
+          "Reorder items by dragging them, and the site keeps that order.",
+          "A sample-content button fills a new database with the whole design, and a written Persian guide explains which part of the admin edits which part of the page.",
+        ],
+      },
+    ],
+    gallery: [
+      {
+        src: mAliSpecialties,
+        alt: "The specialties section: cards for media managing, editing, pre-production, and programme making",
+        caption: "Specialties as a row of cards that scrolls sideways.",
+      },
+      {
+        src: mAliInstagram,
+        alt: "The Instagram section: profile numbers and a row of reel cards with view counts",
+        caption: "Reels with their view counts. Each one opens its post.",
+      },
+      {
+        src: mAliVideos,
+        alt: "The videos section: a large featured interview and smaller video cards",
+        caption: "The first video is featured, the rest follow in a grid.",
+      },
+      {
+        src: mAliGraphics,
+        alt: "The graphics section: posters, a magazine page and packaging in a masonry grid",
+        caption: "Graphic work in a masonry grid.",
+      },
+      {
+        src: mAliPhoneHome,
+        alt: "The hero on a phone",
+        caption: "The hero on a phone.",
+        phone: true,
+      },
+      {
+        src: mAliPhoneInstagram,
+        alt: "The Instagram section on a phone",
+        caption: "Reels on a phone.",
+        phone: true,
+      },
+      {
+        src: mAliPhoneVideos,
+        alt: "The videos section on a phone: two video cards, one over the other",
+        caption: "Videos stack into one column.",
+        phone: true,
+      },
+      {
+        src: mAliPhoneGraphics,
+        alt: "The graphics section on a phone: a magazine page and a packaging box",
+        caption: "Graphic work, one piece at a time.",
+        phone: true,
+      },
+    ],
+    decisions: [
+      "The CMS lives inside the same Next.js app, so there is one project to deploy and one place for him to log in.",
+      "The home page is built ahead of time. Saving in the admin refreshes it straight away, so edits show up without a redeploy and visitors still get a finished page.",
+      "Images are stored with a small blurred preview and their real size, so they fade in without the page jumping.",
+      "Video and image popups are native dialog elements, which trap focus and close on Escape without extra code.",
+      "Styling uses logical properties (start and end instead of left and right), so the right-to-left layout is not a patch on a left-to-right one.",
+      "Local work runs on a copy of the production database, never on production itself.",
+      "Unit tests and browser tests run on every change, and the repo carries written rules for AI agents that are updated with the code.",
+    ],
+    stack: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Payload CMS",
+      "Postgres",
+      "Neon",
+      "Vercel Blob",
+      "CSS Modules",
+      "Vitest",
+      "Playwright",
       "Vercel",
     ],
   },

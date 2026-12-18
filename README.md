@@ -131,7 +131,7 @@ section, the page at `/work/<slug>`, its social image and its sitemap entry.
   entry) without deleting its text. Orange is hidden this way for now; delete
   the `hidden` line to bring it back.
 
-**The Work section is styled for two or three projects.** A fourth needs one
+**The Work section is styled for two or three projects**, and it now shows three (Money, This portfolio, M. Ali Portfolio; Orange is hidden). Bringing Orange back makes four, which needs one
 more CSS rule, or it lands at the wrong height and the stacking animation goes
 wrong. See "Add a fourth project" in [DEVELOPMENT.md](DEVELOPMENT.md#add-a-fourth-project).
 
@@ -182,6 +182,9 @@ when clicked.
 Money's screenshots are taken from its Storybook (sample data, English, dark
 theme), and the portfolio's from a production build of this site, with reduced
 motion on so every section looks finished.
+M. Ali Portfolio's come from its live site (desktop at 1600 px wide, phone at
+390 px wide and 2×), also with reduced motion on. They leave out its contact
+footer, so someone else's phone number isn't republished here.
 
 ### Files in `public/`
 
